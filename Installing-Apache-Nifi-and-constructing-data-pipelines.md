@@ -21,10 +21,10 @@ Apache Nifi pipeline for the above mentioned flow of activities:
 ![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/Influxdb_DP.JPG)
 
 - Consume MQTT topics from ThingsNetwork Server
+![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/MQTT_Sub_ThingsNetwork.JPG)
 
-
-
-
+- Insert data in to influxdb
+![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/influxdb.JPG)
 
 Overall flow of activities to insert a data into owncloud from ThingsNetwork Server:
 - Consume MQTT topics from ThingsNetwork Server
