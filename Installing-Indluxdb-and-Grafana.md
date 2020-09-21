@@ -27,5 +27,6 @@ docker run -d --name=grafana --restart unless-stopped -p 3000:3000 grafana/grafa
 It can be accessed on the web using http://HOST-IP:3000 and enter Username: admin ,Password: admin
 
 **Integrating the influxdb and Grafana**
+
 Refer the below manual from Grafana to add influxdb data source and configure your queries.
 https://grafana.com/docs/grafana/latest/features/datasources/influxdb/
