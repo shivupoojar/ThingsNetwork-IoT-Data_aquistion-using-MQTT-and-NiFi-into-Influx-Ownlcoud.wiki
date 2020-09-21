@@ -31,3 +31,5 @@ Overall flow of activities to insert a data into owncloud from ThingsNetwork Ser
 - Read sensor data from MQTT topic(Which is in json format)
 - Collect and append the data in to day wise csv file
 - Finally, push csv file to owncloud @ every day 1am.
+
+
