@@ -11,3 +11,7 @@ Now in the section **Simulate Uplink**, add Hexadecimal payload of your own size
 
 ![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/Payload_added.JPG)
 
+Decode the payload:
+![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/decode.JPG)
+
+
