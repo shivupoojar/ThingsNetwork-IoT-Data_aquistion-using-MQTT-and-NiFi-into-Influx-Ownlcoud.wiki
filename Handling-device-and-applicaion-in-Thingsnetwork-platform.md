@@ -12,7 +12,7 @@ Now in the section **Simulate Uplink**, add Hexadecimal payload of your own size
 ![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/Payload_added.JPG)
 
 Decode the payload:
-Decoding is the process to convert hexa decimal payload in to json data consisting of different parameter values sent by th sensor and associated metadata.
+Decoding is the process to convert hexa decimal payload in to json data consisting of different parameter values sent by the sensor and it's associated metadata.
 In the below figure, the payload is decoded as:
 ```
 function Decoder(bytes, port) {
