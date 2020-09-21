@@ -16,7 +16,7 @@ $influx
 >SHOW DATABASES
 >CREATE DATABASE IOT
 ```
-**Installing grafana
+**Installing grafana**
 
 Grafana is the open source analytics & monitoring solution for every database(https://grafana.com/)
 
