@@ -1,4 +1,4 @@
-Installing Indluxdb and Grafana
+**Installing Indluxdb**
 
 Influxdb(https://www.influxdata.com/):
 Influxdb is a time series database and it can be used to store the IoT Senssor data base on it's arrival timestamp.
