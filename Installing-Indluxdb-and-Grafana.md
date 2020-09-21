@@ -28,5 +28,5 @@ It can be accessed on the web using http://HOST-IP:3000 and enter Username: admi
 
 **Integrating the influxdb and Grafana**
 
-Refer the below manual from Grafana to add influxdb data source and configure your queries.
+Refer the below manual from Grafana labs to add influxdb data source and configure your queries.
 https://grafana.com/docs/grafana/latest/features/datasources/influxdb/
