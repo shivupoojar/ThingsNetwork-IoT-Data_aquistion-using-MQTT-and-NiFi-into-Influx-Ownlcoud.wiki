@@ -18,5 +18,14 @@ $influx
 ```
 **Installing grafana**
 
-Grafana is the open source analytics & monitoring solution for every database(https://grafana.com/)
+Grafana is the open source analytics & monitoring solution for every database(https://grafana.com/). In this project we will use grafana for visualization of IoT sensor data stored in influxdb database.
+
+It can be installed using docker image[(Docker hub link for the image)](https://hub.docker.com/r/grafana/grafana/)
+```
+docker run -d --name=grafana --restart unless-stopped -p 3000:3000 grafana/grafana
+```
+It can be accessed on the web using http://IP:3000 and 
+
+Enter Username: admin and Password: admin
+
 
