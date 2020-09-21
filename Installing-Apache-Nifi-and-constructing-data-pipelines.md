@@ -32,4 +32,10 @@ Overall flow of activities to insert a data into owncloud from ThingsNetwork Ser
 - Collect and append the data in to day wise csv file
 - Finally, push csv file to owncloud @ every day 1am.
 
+Apache Nifi pipeline for the above mentioned flow of activities:
+- Collect and append the data in to day wise csv file
+![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/MQTTSub_AppendToCSV.JPG)
+
+- Insert csv file to owncloud @ every day 1am.
+![](https://github.com/shivupoojar/ThingsNetwork-IoT-Data_aquistion-using-MQTT-and-NiFi-into-Influx-Ownlcoud/blob/master/UploadFileToOwncloud.JPG )
 
