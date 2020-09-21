@@ -24,8 +24,6 @@ It can be installed using docker image[(Docker hub link for the image)](https://
 ```
 docker run -d --name=grafana --restart unless-stopped -p 3000:3000 grafana/grafana
 ```
-It can be accessed on the web using http://HOST-IP:3000 and 
-
-Enter Username: admin and Password: admin
+It can be accessed on the web using http://HOST-IP:3000 and enter Username: admin ,Password: admin
 
 
