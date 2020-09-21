@@ -14,7 +14,7 @@ docker exec -it influx /bin/bash
 Ue influx client to create the database:
 ```
 $influx
-$SHOW DATABASES
-$CREATE DATABASE IOT
+>SHOW DATABASES
+>CREATE DATABASE IOT
 ````
 ```
